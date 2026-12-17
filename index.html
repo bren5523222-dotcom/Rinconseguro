@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff0f6">
+  <title>Mi rincón musical ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="floaties" aria-hidden="true"><span>♫</span><span>♡</span><span>✦</span><span>♪</span><span>✧</span></div>
+  <header class="topbar"><a class="brand" href="#inicio">♫ <span>mi rincón musical</span> ♡</a><nav><a href="#canciones">Canciones</a><a href="#estadisticas">Estadísticas</a><a href="#dedicatorias">Dedicatorias</a></nav></header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">✧ UN LUGAR PARA SENTIR LA MÚSICA ✧</span>
+        <h1>mi rincón<br><em>musical</em> ♡</h1>
+        <p>Hay canciones que dicen lo que a veces no sabemos explicar. Dejá la tuya y descubrí los pedacitos de otras personas.</p>
+        <a class="button primary" href="#proponer">Compartir una canción 🎧</a>
+        <div class="hero-count"><span class="vinyl">◉</span><strong id="heroTotal">0</strong> canciones compartidas hasta ahora</div>
+      </div>
+      <div class="hero-art">
+        <div class="visual-glow"></div>
+        <div class="disco-frame"><img class="disco-image" src="/assets/disco-un-lugar-seguro.jpg" alt="Disco brillante de Un lugar seguro"></div>
+        <div class="logo-sticker"><img src="/assets/logo-disco-sonoro.jpg" alt="Disco Sonoro Grupal"></div>
+        <span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">♪</span>
+      </div>
+    </section>
+
+    <section class="section form-section" id="proponer">
+      <div class="section-heading"><span class="kicker">TU CANCIÓN, TU HISTORIA</span><h2>Dejá una canción <span>♡</span></h2><p>Quizás alguien necesite escuchar justo eso que vos querés compartir.</p></div>
+      <form id="songForm" class="song-form">
+        <label>Tu nombre <small>(opcional)</small><input name="contributor" maxlength="70" placeholder="¿Cómo te llamamos?"></label>
+        <div class="two-cols"><label>Nombre de la canción <b>*</b><input name="name" id="songName" required maxlength="160" placeholder="La canción que no te cansás de escuchar"></label><label>Artista <b>*</b><input name="artist" id="artist" required maxlength="160" placeholder="¿Quién la canta?"></label></div>
+        <label>¿Qué significa para vos? <small>(opcional)</small><textarea name="message" rows="3" maxlength="500" placeholder="Una dedicatoria, un recuerdo o simplemente lo que te hace sentir..."></textarea></label>
+        <input name="website" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="button" class="button search-button" id="searchButton">Buscar canción en Spotify ♫</button>
+        <div id="searchResults" class="search-results" aria-live="polite"></div>
+        <div id="chosenTrack" class="chosen-track" hidden></div>
+        <button class="button primary submit-button" type="submit" disabled id="submitButton">Enviar mi canción ♡</button>
+        <p class="form-note">* Primero elegí la coincidencia correcta de Spotify.</p><p id="formStatus" role="status" class="status"></p>
+      </form>
+    </section>
+
+    <section class="section" id="canciones">
+      <div class="section-heading"><span class="kicker">UNA CANCIÓN PUEDE UNIRNOS</span><h2>Lo que compartimos <span>♪</span></h2><p>Cada recomendación es una pequeña ventana a otro mundo.</p></div>
+      <div id="songList" class="song-grid"><div class="empty">Cargando canciones... ♡</div></div>
+    </section>
+
+    <section class="stats-section section" id="estadisticas">
+      <div class="section-heading"><span class="kicker">NUESTRO UNIVERSO SONORO</span><h2>El rincón en números ✧</h2></div>
+      <div class="stats-grid">
+        <article class="stat pink"><span>♫</span><strong id="statTotal">0</strong><small>canciones propuestas</small></article>
+        <article class="stat blue"><span>🎤</span><strong id="statArtists">0</strong><small>artistas diferentes</small></article>
+        <article class="stat yellow"><span>♡</span><strong id="statPeople">0</strong><small>personas participantes</small></article>
+        <article class="stat green"><span>✉</span><strong id="statDedications">0</strong><small>dedicatorias compartidas</small></article>
+      </div>
+    </section>
+
+    <section class="section dedications-section" id="dedicatorias">
+      <div class="section-heading"><span class="kicker">PALABRAS QUE ACOMPAÑAN MELODÍAS</span><h2>Dedicatorias <span>♡</span></h2><p>Mensajes que viajaron junto a una canción.</p></div>
+      <div id="dedicationList" class="dedication-list"><div class="empty">Todavía no hay dedicatorias. ¡La primera puede ser tuya!</div></div>
+    </section>
+  </main>
+  <footer><div class="footer-note">♫ &nbsp; ♡ &nbsp; ✧</div><p>Un lugar para guardar canciones y compartir un pedacito de nosotros.</p><a href="https://open.spotify.com/playlist/0gvuDIJyQVkNgm3tZgsseb" target="_blank" rel="noopener">Escuchar la playlist en Spotify ↗</a><small>Hecho con música y cariño ♡</small></footer>
+  <script src="/app.js" defer></script>
+</body></html>
